@@ -188,10 +188,23 @@ DiaLibris 采用 **免费基础版 + DiaLibris Pro + 全部主题解锁** 的权
   <img src="promo/harmonyos-teaser.png" alt="DiaLibris 鸿蒙版即将推出" width="100%">
 </p>
 
-**DiaLibris 鸿蒙版** 正在筹备中，即将登陆 HarmonyOS NEXT：
+**DiaLibris 鸿蒙版** 正在筹备中，即将登陆 HarmonyOS NEXT —— 下图为鸿蒙版**书架界面实机截图**：
 - 与 Windows 版同源的原生排版与主题体系
-- 专为鸿蒙打造的原生阅读体验，流畅如一
-- 鸿蒙端权益独立，正式发布信息将通过官网第一时间公布
+- 书架、书单、笔记、我的四大板块一屏直达，掌上书房随手翻开
+- 所有内容保存在本机，鸿蒙端权益独立，正式发布信息将通过官网第一时间公布
+
+<table>
+  <tr>
+    <td width="240" valign="top"><img src="screenshots/harmonyos-bookshelf.png" alt="DiaLibris 鸿蒙版书架界面（实机截图）" width="240"></td>
+    <td valign="top">
+      <b>鸿蒙版 · 书架界面实机截图</b><br><br>
+      · 顶部「继续阅读」卡片：最近阅读的书、阅读进度与「继续」按钮一目了然<br>
+      · 书架三列网格，封面标注 EPUB / HTML 等格式，支持搜索、排序与编辑书架<br>
+      · 底部导航：书架 · 书单 · 笔记 · 我的<br>
+      · 所有内容均保存在本机，不上传云端
+    </td>
+  </tr>
+</table>
 
 敬请关注官网 **[amazesoft.xyz](https://amazesoft.xyz)**，第一时间获取鸿蒙版上线消息与内测机会。
 
